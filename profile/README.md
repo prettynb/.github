@@ -1,12 +1,3 @@
-## prettynb 
+# prettynb
 
-
-```mermaid
-graph BT
-	id1[(Notebook)]
-	id2[(Note)] --> id1
-	Link --> id2
-	Url --> id2
-	CodeBlock --> id2
-	Tag --> id2
-```
+<img width="819" height="546" alt="Pretty-Notebook-Nighttime" src="https://github.com/user-attachments/assets/fb3468d0-f260-42ab-a2f1-a315bc3ee5ac" />
